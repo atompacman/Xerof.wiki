@@ -1,5 +1,3 @@
-# Environment variables (Linux)
-
 * **NL_GRAMMAR_ROOT**: The location of the datapack needed by QuickNLP. The RegressionTool only uses this env. var. if regression test parameters `corpus.root` or `corpus.config` are set to `default` or are unspecified. The default regression corpora root directory would then be **NL_GRAMMAR_ROOT**`/regression/engines/corpus` and the default corpus list file would be **NL_GRAMMAR_ROOT**`/regression/engines/corpus/corpus.conf`.
 
 * **NL_GRAMMAR_OUTPUT**: The directory where QuickNLP dumps his stuff. Again, the RegressionTool only uses this env. var. if the regression test parameter `test.output.root` is set to `default` or is unspecified. The default regression test output directory would then be **NL_GRAMMAR_OUTPUT/regression_tests**
