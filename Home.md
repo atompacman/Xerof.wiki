@@ -3,5 +3,5 @@ Documentation for version 1.7.3, last updated on March 26th 2015
 
 ## Setup
 
-* [Environment variables](Environment variables (Linux))
-* [Test properties](Test properties)
+* [Setup your environment variables](Environment variables (Linux))
+* [Create a test property file](Test properties)
