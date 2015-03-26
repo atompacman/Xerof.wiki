@@ -1,1 +1,1 @@
-QuickNLP: https://git.labs.nuance.com/quicknlp/quicknlp
+QuickNLP: https://git.labs.nuance.com/quicknlp/quicknlp. Make sure to read the [installation procedure](https://git.labs.nuance.com/quicknlp/quicknlp/blob/develop/README.md).
