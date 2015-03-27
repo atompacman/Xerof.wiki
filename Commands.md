@@ -36,9 +36,6 @@ Used properties:
 * [`test.sampling.seed`](Test properties)
 * [`corpus.root`](Test properties)
 * [`corpus.config`](Test properties)
-* [`corpus.config`](Test properties)
-* [`corpus.config`](Test properties)
-
-print.graph               = true
-metrics.showadvancedcf    = true
-confidence.threshold	  = default
+* [`print.graph  `](Test properties)
+* [`metrics.showadvancedcf`](Test properties)
+* [`confidence.threshold`](Test properties)
