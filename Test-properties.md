@@ -20,6 +20,8 @@ Regression test properties must be written in a file that is passed to the Regre
 
 * `corpus.config`: The list of corpora to process. See ???. Default: [**NL_GRAMMAR_ROOT**](Environment variables (Linux))`/regression/engines/corpus/corpus.conf`.
 
+* `corpus.preprocess.targets`: Default: `none`.
+
 * `print.graph`: Write fancy graphs all over the place. Default: `true`.
  
 * `metrics.showadvancedcf`: Add some advanced canonical scores in the global text file summary. Default: `false`.
